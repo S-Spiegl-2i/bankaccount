@@ -24,3 +24,9 @@ def test_deposit(bankAccount):
     bankAccount.deposit(10)
     assert bankAccount.balance == 10
 
+def test_withdraw(bankAccount):
+    bankAccount.deposit(10)
+    bankAccount.withdraw(5)
+    assert bankAccount.balance == 5
+
+
